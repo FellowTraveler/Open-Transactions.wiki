@@ -1,1 +1,1 @@
-Welcome to the Open-Transactions wiki!
+See the official wiki: [Open-Transactions Wiki](http://opentransactions.org/)
